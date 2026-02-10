@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 
 @SpringBootApplication
-
+@EnableConfigurationProperties(EstatisticaProperties.class)
 public class DesafioTransacaoItauApplication {
 
 	public static void main(String[] args) {
